@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: id
+translation_key: memilih-vps
 title: "Sebelum memilih VPS, catat tiga hal ini"
 description: "Gunakan kebutuhan aplikasi, lokasi pengguna, dan cara pemulihan sebagai dasar memilih server."
 ---

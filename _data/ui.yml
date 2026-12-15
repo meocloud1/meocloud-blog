@@ -1,0 +1,42 @@
+id:
+  home_path: "/"
+  title: Blog MeoCloud
+  description: Catatan dan panduan berbahasa Indonesia tentang cloud, VPS, dan pengelolaan server.
+  skip: Langsung ke konten
+  home_label: Beranda Blog MeoCloud
+  navigation: Navigasi utama
+  home: Beranda
+  docs: Dokumentasi
+  language: Pilih bahasa
+  top: Kembali ke atas
+  back: Semua artikel
+  tagline: Catatan praktis tentang cloud, VPS, dan cara merawat server.
+  recent: Artikel terbaru
+  featured: Panduan pilihan
+  vps_title: Menyiapkan VPS untuk Windows
+  vps_summary: Periksa spesifikasi server, firmware, dan pilihan instalasi di KVM.
+  ocean_title: Tiga cara memasang Windows di DigitalOcean
+  ocean_summary: Bandingkan image kustom, mode pemulihan, dan instalasi langsung.
+  linode_title: Tanya jawab seputar Windows di Linode
+  linode_summary: Kapan server boleh dimulai ulang dan apa yang perlu dicek saat koneksi terputus?
+en:
+  home_path: "/en/"
+  title: MeoCloud Blog
+  description: Practical guides to cloud hosting, virtual private servers, and server management.
+  skip: Skip to content
+  home_label: MeoCloud Blog home
+  navigation: Main navigation
+  home: Home
+  docs: Documentation
+  language: Choose language
+  top: Back to top
+  back: All posts
+  tagline: Practical notes on cloud hosting, VPS setups, and server maintenance.
+  recent: Latest posts
+  featured: Featured guides
+  vps_title: Preparing a VPS for Windows
+  vps_summary: Check server requirements, firmware, and installation options for KVM.
+  ocean_title: Three ways to install Windows on DigitalOcean
+  ocean_summary: Compare custom images, recovery mode, and direct installation.
+  linode_title: Windows on Linode FAQ
+  linode_summary: When can you restart your server? What should you check if Remote Desktop disconnects?

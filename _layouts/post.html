@@ -1,8 +1,9 @@
 ---
 layout: default
 ---
+{% assign ui = site.data.ui[page.lang] %}
 <article class="post">
-  <a class="back" href="{{ '/' | relative_url }}"><svg class="arrow left" aria-hidden="true"><use href="#arrow"/></svg> Semua artikel</a>
+  <a class="back" href="{{ ui.home_path | relative_url }}"><svg class="arrow left" aria-hidden="true"><use href="#arrow"/></svg> {{ ui.back }}</a>
   <h1>{{ page.title | escape }}</h1>
   <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
   <div class="body">{{ content }}</div>

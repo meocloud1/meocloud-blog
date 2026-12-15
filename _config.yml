@@ -11,5 +11,6 @@ defaults:
       type: posts
     values:
       layout: post
+      lang: id
 exclude:
   - README.md
