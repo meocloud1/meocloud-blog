@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="icon" type="image/webp" href="{{ '/assets/meocloud.webp' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/blog.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#konten">Langsung ke konten</a>
+  <header class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Beranda Blog MeoCloud">
+      <img src="{{ '/assets/meocloud.webp' | relative_url }}" alt="MeoCloud" width="88" height="55">
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="{{ '/' | relative_url }}">Beranda</a>
+      <a href="https://docs.ohmigoo.eu.org/">Dokumentasi <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="konten">{{ content }}</main>
+  <footer class="wrap">
+    <span>© 2027 MeoCloud</span>
+    <a href="#konten">Kembali ke atas <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

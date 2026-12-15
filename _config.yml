@@ -1,0 +1,15 @@
+title: Blog MeoCloud
+description: Catatan dan panduan berbahasa Indonesia tentang cloud, VPS, dan pengelolaan server.
+lang: id
+timezone: Asia/Jakarta
+permalink: /artikel/:title/
+future: false
+show_drafts: false
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md

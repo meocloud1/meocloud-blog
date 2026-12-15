@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<section class="intro">
+  <div class="wrap">
+    <div>
+      <h1>Blog <span>MeoCloud</span></h1>
+      <p>Catatan praktis seputar cloud, mulai dari memilih VPS hingga merawat server sehari-hari.</p>
+    </div>
+    <img src="{{ '/assets/notebook.svg' | relative_url }}" alt="" width="420" height="286">
+  </div>
+</section>
+<section class="wrap collection">
+  {% if site.posts.size > 0 %}
+    <h2>Artikel terbaru</h2>
+    {% for post in site.posts %}
+      <article>
+        <a class="row" href="{{ post.url | relative_url }}">
+          <div>
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d.%m.%Y" }}</time>
+            <h3>{{ post.title | escape }}</h3>
+            <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncatewords: 32 | escape }}</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </article>
+    {% endfor %}
+  {% else %}
+    <h2>Panduan pilihan</h2>
+    <a class="row" href="https://docs.ohmigoo.eu.org/docs/docs.html?lang=id">
+      <div>
+        <span class="source">Dokumentasi MeoCloud</span>
+        <h3>Menyiapkan VPS untuk Windows</h3>
+        <p>Periksa persyaratan server, jenis firmware, dan pilihan instalasi Windows di KVM.</p>
+      </div>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+  {% endif %}
+</section>

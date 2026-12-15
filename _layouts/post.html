@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article class="wrap post">
+  <a class="back" href="{{ '/' | relative_url }}">← Semua artikel</a>
+  <h1>{{ page.title | escape }}</h1>
+  <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
+  <div class="body">{{ content }}</div>
+</article>
